@@ -1,0 +1,10 @@
+DQN 4-64-64-2, student 4-32-32-2
+
+version            bytes same as dqn%  mean length  ns/decision    agents in 10%
+dqn float32        18440       100.00        496.9       5856.6              285
+dqn int8            5520        86.10         16.6       2857.3              583
+student float32     5128        93.15        500.0       2409.9              692
+student int8        1744        92.40        487.8       1295.3             1287
+
+mean length: CartPole steps survived, out of 500 (100 games).
+agents in 10%: how many agents can decide in 10% of a 60 FPS frame (1.67 ms).
